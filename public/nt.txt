@@ -1,0 +1,4 @@
+crear una estructura de carpetas
+ng generate c  components/agregar-palabra 
+
+ng g c components/lista-palabras
